@@ -2,7 +2,7 @@
 
 작성 2026-12-18 KST · 브랜치 `search-insertion` · 대상 [탐색 기반 삽입 시나리오](search_scenario.md)
 
-전문가 구조는 바꾸지 않았다. 측정을 위해 [expert_search.py](../expert_search.py)에 두 가지만 더했다. 둘 다 기본값에서는 아무 동작도 하지 않으며, 수집 로그와 결과가 같음을 확인했다(예: 수평 시드 10은 10.20 s, 0.146 mm로 동일).
+전문가 구조는 바꾸지 않았다. 측정을 위해 [expert_search.py](../pih/expert/expert_search.py)에 두 가지만 더했다. 둘 다 기본값에서는 아무 동작도 하지 않으며, 수집 로그와 결과가 같음을 확인했다(예: 수평 시드 10은 10.20 s, 0.146 mm로 동일).
 
 - **기록용 훅:** `transfer_end`, `s1_end`, `s2_found`, `before_probe`, `before_open`
 - **믿음 오차 주입:** `Config.belief_err_mm`. A-2 전용이다.
@@ -11,9 +11,9 @@
 
 | 항목 | 스크립트 | 결과 파일 |
 |---|---|---|
-| A-1 | [measure_a1.py](../measure_a1.py), [plot_a1.py](../plot_a1.py) | `results/review/a1_*.csv`, `a1_release.png` |
-| A-2 | [measure_a2.py](../measure_a2.py), [plot_a2.py](../plot_a2.py) | `results/review/a2_*.csv`, `a2_capture.png` |
-| A-3 | [measure_a3.py](../measure_a3.py), [plot_a3.py](../plot_a3.py) | `results/review/a3_sweeps.csv`, `a3_reference.json`, `a3_contact.png` |
+| A-1 | [measure_a1.py](../scripts/measure/v1/measure_a1.py), [plot_a1.py](../scripts/measure/v1/plot_a1.py) | `results/review/a1_*.csv`, `a1_release.png` |
+| A-2 | [measure_a2.py](../scripts/measure/v1/measure_a2.py), [plot_a2.py](../scripts/measure/v1/plot_a2.py) | `results/review/a2_*.csv`, `a2_capture.png` |
+| A-3 | [measure_a3.py](../scripts/measure/v1/measure_a3.py), [plot_a3.py](../scripts/measure/v1/plot_a3.py) | `results/review/a3_sweeps.csv`, `a3_reference.json`, `a3_contact.png` |
 
 공통 환경: 클라우드 CPU, MuJoCo 3.3.7, 1 ms 물리 스텝, 25 Hz 명령, 외력 추정 잡음 1 N(A-3 정적 시험은 0 N).
 
@@ -222,14 +222,14 @@
 - 형상, 마찰계수, FR-02, 12 s 제한은 바꾸지 않는다. 접촉 모델(솔버 설정, 패드 충돌 형상)만 바꾼다.
 - 월드 설정은 전문가·정책 성공률이 아니라 물리 측정으로 고른다.
 
-v1 결과는 태그 `review-v1`로 보존했다. 원자료는 [results/review/v2/](results/review/v2/), 월드 변형은 [world_v2.py](../world_v2.py)에 있다.
+v1 결과는 태그 `review-v1`로 보존했다. 원자료는 [results/review/v2/](results/review/v2/), 월드 변형은 [world_v2.py](../pih/sim/world_v2.py)에 있다.
 
 **지시서 전제와 다른 점**
 - **C2b = C0:** 현행 모델(Menagerie 2F-85)이 이미 `cone="elliptic" impratio="10"`이다.
 - **P0은 단일 박스가 아니다:** 손가락 길이 방향으로 박스 2개(pad1 μ 0.7, pad2 μ 0.6, 각 22 × 8 × 18.75 mm)이고, 폭 방향(local x, 22 mm)으로는 1개다. 수평 파지에서는 핀 축이 이 폭 방향과 나란하다. 그래서 P2는 **폭 방향 2분할**로 정의했다(박스 질량 0, 외곽·표면 높이·마찰·접촉 파라미터 동일, 손가락당 박스 4개).
 - **마찰계수:** 패드 `priority=1`이므로 패드 값이 적용된다. 실제 μ는 0.7 / 0.6이고, 기립 축 방향 한계는 약 59 N이다(앞서 적은 90 N은 정정).
 
-## 1단계: 30 N 전단과 무부하 크리프 ([measure_v2_shear.py](../measure_v2_shear.py), [measure_v2_creep.py](../measure_v2_creep.py))
+## 1단계: 30 N 전단과 무부하 크리프 ([measure_v2_shear.py](../scripts/measure/v2/measure_v2_shear.py), [measure_v2_creep.py](../scripts/measure/v2/measure_v2_creep.py))
 
 ### 전단 (시드 12, P0 · C0)
 
@@ -257,7 +257,7 @@ v1 결과는 태그 `review-v1`로 보존했다. 원자료는 [results/review/v2
 
 ![creep stage 1](results/review/v2/creep_stage1.png)
 
-## 2단계: 축소 행렬 ([measure_v2_matrix.py](../measure_v2_matrix.py), [measure_v2_extra.py](../measure_v2_extra.py))
+## 2단계: 축소 행렬 ([measure_v2_matrix.py](../scripts/measure/v2/measure_v2_matrix.py), [measure_v2_extra.py](../scripts/measure/v2/measure_v2_extra.py))
 
 | 조합 | 기립 무부하 / 4 N (mm) | 수평 무부하 / 4 N (mm) | 크리프 판정 |
 |---|---|---|---|
@@ -286,7 +286,7 @@ v1 결과는 태그 `review-v1`로 보존했다. 원자료는 [results/review/v2
 
 ![matrix](results/review/v2/matrix.png)
 
-## 3단계: 핀-홀·바닥 접촉 ([measure_v2_stage3.py](../measure_v2_stage3.py))
+## 3단계: 핀-홀·바닥 접촉 ([measure_v2_stage3.py](../scripts/measure/v2/measure_v2_stage3.py))
 
 | 항목 | 기립 P0 C0 | 기립 P2 C3 | 수평 P0 C0 | 수평 P2 C3 |
 |---|---:|---:|---:|---:|
@@ -312,7 +312,7 @@ v1 결과는 태그 `review-v1`로 보존했다. 원자료는 [results/review/v2
 - 수평 자세에서 직교 방향 힘을 받을 때의 손 안 회전은 비틀림 저항의 한계다. 이론상 실물에서도 회전할 수준이다.
 - P2 수평은 v1 공칭값으로는 전문가가 S1까지 가지 못한다. 그래서 정적 시험 준비에는 정답 기반의 보조 경로(중심 맞춤, 수직 세우기, 하강)를 썼다. 제어에는 쓰지 않았다.
 
-## 4단계: v2 재측정 ([measure_v2_stage4.py](../measure_v2_stage4.py))
+## 4단계: v2 재측정 ([measure_v2_stage4.py](../scripts/measure/v2/measure_v2_stage4.py))
 
 | 항목 | v1 | v2 |
 |---|---|---|
@@ -358,7 +358,7 @@ v1 결과는 태그 `review-v1`로 보존했다. 원자료는 [results/review/v2
 - **T3(접촉 배치 반전)·T4(± 직교 하중):** T5 결과에 따라 결정한다.
 - **T6(솔버 변경):** 현재는 필요 없다. C3로 크리프 목표를 충족했다.
 
-## 5단계: 기준선 재평가 ([measure_v2_stage5.py](../measure_v2_stage5.py))
+## 5단계: 기준선 재평가 ([measure_v2_stage5.py](../scripts/measure/v2/measure_v2_stage5.py))
 
 기존 전문가를 파라미터를 고정한 채, 검증 위치 50곳 × 2자세(100회)에서 평가했다.
 
@@ -368,7 +368,7 @@ v1 결과는 태그 `review-v1`로 보존했다. 원자료는 [results/review/v2
 | v2 (P2 C3) / v1 | 50/50 | 0/50 | S1 접촉 실패 50 |
 | v2 (P2 C3) / `v2nominal` (별도 표기) | 50/50 (평균 오차 0.208 mm) | 48/50 (평균 오차 0.313 mm) | 경계 초과 2 |
 
-- **기존 ACT 가중치는 이 작업 공간에 없다.** 원 저장소의 `build/`는 버전 관리 대상이 아니다. 따라서 ACT 고정 재평가는 수행하지 못했다. 가중치 파일(`build/double/act.pt`)을 받으면 [evaluate.py](../evaluate.py)로 같은 위치에서 v2를 평가할 수 있다. 다만 기존 ACT는 절대 관절각 정책이므로 월드 변경만 반영된다.
+- **기존 ACT 가중치는 이 작업 공간에 없다.** 원 저장소의 `build/`는 버전 관리 대상이 아니다. 따라서 ACT 고정 재평가는 수행하지 못했다. 가중치 파일(`build/double/act.pt`)을 받으면 [evaluate.py](../legacy/evaluate.py)로 같은 위치에서 v2를 평가할 수 있다. 다만 기존 ACT는 절대 관절각 정책이므로 월드 변경만 반영된다.
 - v2 재학습 결과와는 따로 관리한다(이번 범위 밖).
 
 **해석:** v2에서 기존 전문가를 그대로 쓰려면 공칭 손 안 모델 재보정이 전제된다. 재보정만으로 수평 성공은 v1 월드의 45/50에서 48/50이 됐다. 기립 해제 보정(0.22 → d 방향 0.14, 직교 방향 0.18 mm)은 아직 반영하지 않았다.

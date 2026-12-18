@@ -4,7 +4,7 @@
 
 ## 실험 범위
 
-기본 ACT 검증 기록에서 그리퍼를 열기 전 걸림 징후가 나타나는지 확인한다. [실험 코드](../recovery.py)는 저장 명령을 처음부터 물리 재생한다. 경보가 울리면 남은 명령을 폐기하고 IK 전문가가 한 번만 복구한다. 원래 평가에 사용한 같은 시드와 자세, 1 ms 물리 스텝, 25 Hz 명령 주기, 12초 제한, 0.5 mm XY 기준을 유지한다. 재시도할 때 시계와 성공 판정 상태를 초기화하지 않는다.
+기본 ACT 검증 기록에서 그리퍼를 열기 전 걸림 징후가 나타나는지 확인한다. [실험 코드](../legacy/recovery.py)는 저장 명령을 처음부터 물리 재생한다. 경보가 울리면 남은 명령을 폐기하고 IK 전문가가 한 번만 복구한다. 원래 평가에 사용한 같은 시드와 자세, 1 ms 물리 스텝, 25 Hz 명령 주기, 12초 제한, 0.5 mm XY 기준을 유지한다. 재시도할 때 시계와 성공 판정 상태를 초기화하지 않는다.
 
 감지는 손목 F/T, 접촉, 핀 정답을 읽지 않는다. 복구 전문가는 시뮬레이터의 핀 자세와 양쪽 접촉 상태를 사용한다. 이 결과는 동일한 검증 사례에서 조정한 진단용 실험이다. 기존 정책의 성능과 분리한다. 실물에서의 동작이나 학습한 복구 능력을 입증하지 않는다.
 
@@ -34,23 +34,23 @@
 [기본 ACT의 100회 검증 기록](training.md)과 로봇 모델을 준비한다. 출력 경로는 새 디렉터리를 지정한다. 압축본에 결과 폴더가 있다면 바로 Viewer를 실행한다.
 
 ```bash
-python recovery.py --folder build/double/act_val --out build/recovery
-MUJOCO_GL=glfw python view_bc.py replay --folder build/recovery --seed 643 --pose upright --speed 0.5
-MUJOCO_GL=glfw python view_bc.py replay --folder build/recovery --seed 249 --pose lying --speed 0.5
+python -m legacy.recovery --folder build/double/act_val --out build/recovery
+MUJOCO_GL=glfw python -m legacy.view_bc replay --folder build/recovery --seed 643 --pose upright --speed 0.5
+MUJOCO_GL=glfw python -m legacy.view_bc replay --folder build/recovery --seed 249 --pose lying --speed 0.5
 ```
 
 재생 화면에 original, withdraw, level, spiral, center, retry, insert, release, retreat가 표시된다. 원본과 비교하려면 폴더만 build/double/act_val로 바꾼다. 복구는 replay에서만 볼 수 있다.
 
 ## 학습용 시연 파일럿
 
-[별도 생성기](../recovery_demo.py)는 학습 세트의 전문가 명령에서 중심 정렬 5스텝 동안 XY 목표 오차를 점진적으로 추가하고 삽입 시 유지한다. 로봇의 목표 명령만 바꾸며 핀 자세는 물리 엔진이 계산한다. 입력 데이터는 [500개 분할](dataset.md)의 train에서만 읽는다.
+[별도 생성기](../legacy/recovery_demo.py)는 학습 세트의 전문가 명령에서 중심 정렬 5스텝 동안 XY 목표 오차를 점진적으로 추가하고 삽입 시 유지한다. 로봇의 목표 명령만 바꾸며 핀 자세는 물리 엔진이 계산한다. 입력 데이터는 [500개 분할](dataset.md)의 train에서만 읽는다.
 
 ```bash
-MUJOCO_GL=egl python recovery_demo.py --seed 0 --offset 2 0 --out build/recovery_demo
-MUJOCO_GL=egl python recovery_demo.py --seed 1 --offset 0 -2 --out build/recovery_y
-python check_recovery.py build/recovery_demo build/recovery_y build/recovery
+MUJOCO_GL=egl python -m legacy.recovery_demo --seed 0 --offset 2 0 --out build/recovery_demo
+MUJOCO_GL=egl python -m legacy.recovery_demo --seed 1 --offset 0 -2 --out build/recovery_y
+python -m legacy.check_recovery build/recovery_demo build/recovery_y build/recovery
 ```
 
 [시드 0](results/recovery_demo.csv)은 기립이 성공했고 수평은 최종 XY 0.519 mm로 시간 초과했다. [시드 1](results/recovery_y.csv)은 수평이 성공했고 기립은 경보 없이 삽입에 실패했다. 성공 시연 2개만 RGB, 관절 상태, 행동, 단계 등이 포함된 HDF5로 저장했다. 기존 학습 세트는 변경하지 않았다. 이 파일에는 의도적으로 틀린 접근 명령도 포함된다. 학습 시 오차 주입 구간을 분리하고 가변 길이 처리와 재시도 판단을 추가해야 한다.
 
-[검사](../check_recovery.py)는 합성 높이 입력의 분기, 원본 명령 일치, 경보 발생 기록 재생, 학습용 성공 시연의 관절·핀 궤적 재현을 확인한다. 중간 끼임 동작은 시드 211의 정상 삽입 도중 강제로 호출해 별도 점검한다. 기립은 약 8.75 mm 진입 후 후퇴와 재삽입에 성공했다. 수평은 약 7.42 mm에서 후퇴하고 다시 삽입했으나 XY 0.506 mm로 실패했다. 실제 끼임 상황에서의 감지 성능은 미검증이다.
+[검사](../legacy/check_recovery.py)는 합성 높이 입력의 분기, 원본 명령 일치, 경보 발생 기록 재생, 학습용 성공 시연의 관절·핀 궤적 재현을 확인한다. 중간 끼임 동작은 시드 211의 정상 삽입 도중 강제로 호출해 별도 점검한다. 기립은 약 8.75 mm 진입 후 후퇴와 재삽입에 성공했다. 수평은 약 7.42 mm에서 후퇴하고 다시 삽입했으나 XY 0.506 mm로 실패했다. 실제 끼임 상황에서의 감지 성능은 미검증이다.

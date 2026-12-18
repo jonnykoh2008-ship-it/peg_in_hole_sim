@@ -2,11 +2,11 @@
 
 [문서 인덱스](README.md) · [FR-01](requirements.md#fr-01) · 결합 및 단일 배치 파지 시험 통과
 
-[실행 안내](run.md)대로 모델을 변환한 후 [검증 코드](../check_robot.py)를 실행한다. 이 단계는 로봇 모델 점검용이다. 홀 삽입과 학습 정책 평가는 별도로 진행한다.
+[실행 안내](run.md)대로 모델을 변환한 후 [검증 코드](../tests/check_robot.py)를 실행한다. 이 단계는 로봇 모델 점검용이다. 홀 삽입과 학습 정책 평가는 별도로 진행한다.
 
 ## 모델 생성 과정
 
-[변환 코드](../build_robot.py)가 아래 두 커밋에서 원본 파일을 가져온다.
+[변환 코드](../pih/sim/build_robot.py)가 아래 두 커밋에서 원본 파일을 가져온다.
 
 - [Doosan Robotics doosan-robot2](https://github.com/DoosanRobotics/doosan-robot2/tree/8a17c43590f30ed21b229fa9beb0047e66def641/dsr_description2) · Jazzy의 `urdf/a0912.urdf`와 `mujoco_models/a0912/assets`의 STL 14개
 - [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie/tree/c78175e250ba36b0c131b8886bdce64eb77bb22a/robotiq_2f85) · `2f85.xml`과 STL 8개

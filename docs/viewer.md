@@ -6,8 +6,8 @@
 cd ~/Telepix_IL
 source .venv/bin/activate
 export MUJOCO_GL=glfw
-python view_bc.py replay --folder build/double/act_val --seed 235
-python view_bc.py policy --folder build/double/act_val --checkpoint build/double/act.pt --seed 235
+python -m legacy.view_bc replay --folder build/double/act_val --seed 235
+python -m legacy.view_bc policy --folder build/double/act_val --checkpoint build/double/act.pt --seed 235
 ```
 
 확정 BC는 위 명령의 `act_val`과 `act.pt`를 각각 `bc_val`과 `bc.pt`로 바꾼다. TCP 손실 제외 대조군은 `plain_val`과 `plain.pt`다.
@@ -20,15 +20,15 @@ python view_bc.py policy --folder build/double/act_val --checkpoint build/double
 cd ~/Telepix_IL
 source .venv/bin/activate
 export MUJOCO_GL=glfw
-test -f build/robot/robot.xml || python build_robot.py
-python view_bc.py replay --seed 235 --speed 0.5 --contacts
+test -f build/robot/robot.xml || python -m pih.sim.build_robot
+python -m legacy.view_bc replay --seed 235 --speed 0.5 --contacts
 ```
 
-[Viewer](../view_bc.py)는 CSV 순서로 선택된 첫 에피소드를 표시한다. 위 명령은 기립 실패로 시작한다. N을 누르면 같은 위치의 수평 성공을 볼 수 있다. 마지막에는 결과를 표시하고 기다린다. 한 건만 선택하면 N도 같은 장면을 다시 실행한다.
+[Viewer](../legacy/view_bc.py)는 CSV 순서로 선택된 첫 에피소드를 표시한다. 위 명령은 기립 실패로 시작한다. N을 누르면 같은 위치의 수평 성공을 볼 수 있다. 마지막에는 결과를 표시하고 기다린다. 한 건만 선택하면 N도 같은 장면을 다시 실행한다.
 
 ```bash
-python view_bc.py replay --pose upright --outcome failed --paused
-python view_bc.py policy --seed 211 --pose lying
+python -m legacy.view_bc replay --pose upright --outcome failed --paused
+python -m legacy.view_bc policy --seed 211 --pose lying
 ```
 
 - replay는 저장 명령을 재실행한다. policy는 CSV에서 초기 배치를 가져와 현재 RGB와 관절 상태로 지정한 모델을 다시 실행한다. 렌더링 환경에 따라 기존 결과와 달라질 수 있다.

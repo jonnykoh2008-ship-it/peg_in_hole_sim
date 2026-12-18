@@ -1,6 +1,6 @@
 # 탐색 기반 삽입 시나리오(S0~S4) 검토용 인계 문서
 
-작성 2026-12-18 17:30 KST · 브랜치 `search-insertion` · 구현 [expert_search.py](../expert_search.py), [sensing.py](../sensing.py)
+작성 2026-12-18 17:30 KST · 브랜치 `search-insertion` · 구현 [expert_search.py](../pih/expert/expert_search.py), [sensing.py](../pih/sim/sensing.py)
 
 ## 1. 목적과 전제
 
@@ -94,9 +94,9 @@ d는 손가락 닫힘 방향을 수평면에 투영한 단위벡터다. 패드 �
 
 ## 7. 다음 단계(진행 중)
 
-- 데이터 수집: 학습 400, 검증 100. 실패한 (위치, 자세)는 기존 분할 규칙으로 보충한다([collect_search.py](../collect_search.py), [topup_search.py](../topup_search.py)).
-- 정책([search_policy.py](../search_policy.py)): BC(1스텝 MLP)와 ACT(CVAE·Transformer, 5스텝 묶음과 시간 앙상블).
+- 데이터 수집: 학습 400, 검증 100. 실패한 (위치, 자세)는 기존 분할 규칙으로 보충한다([collect_search.py](../scripts/data/collect_search.py), [topup_search.py](../scripts/data/topup_search.py)).
+- 정책([search_policy.py](../pih/learning/search_policy.py)): BC(1스텝 MLP)와 ACT(CVAE·Transformer, 5스텝 묶음과 시간 앙상블).
   - 행동은 대칭 로그 스케일로 학습한다.
   - 손실은 행동 Smooth L1(접촉 단계 ×3)에 단계 교차 엔트로피 0.2배, 이벤트 이진 교차 엔트로피 0.2배를 더한다. ACT에는 KL 0.1배를 추가한다.
-- 평가([evaluate_search.py](../evaluate_search.py)): 검증 100회로 확인한 뒤 시험 200회를 실행한다.
+- 평가([evaluate_search.py](../scripts/eval/evaluate_search.py)): 검증 100회로 확인한 뒤 시험 200회를 실행한다.
 - 소거 실험(미실행): 기울기 없음, 재정렬 없음, spiral 없음, 인식 노이즈 4 mm.

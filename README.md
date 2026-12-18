@@ -34,4 +34,19 @@ MuJoCo에서 Doosan A0912와 Robotiq 2F-85로 바닥의 원형 핀을 집어 고
 
 XY 오차 기준을 적용해 학습에 쓰지 않은 위치 6곳에서 두 자세를 각각 시험했다. 전문가는 12/12, 학습 정책은 7/12에 성공했다. [시도별 결과와 실패 분석](docs/evaluation.md)에서 같은 배치에 관절 명령 변화량을 제한한 실험도 비교할 수 있다.
 
+## 코드 구조
+
+모든 명령은 저장소 루트에서 `python -m 패키지.모듈` 형태로 실행한다(예: `python -m tests.check_task`). 결과 경로 `build/`, `docs/results/`는 루트 기준이다.
+
+| 폴더 | 내용 |
+|---|---|
+| `pih/sim` | 작업 월드(`peg_task`), 로봇 모델 생성(`build_robot`), 월드 v2 변형(`world_v2`), 외력 추정(`sensing`), 영상 기록(`record`) |
+| `pih/expert` | S0~S4 탐색 삽입 전문가(`expert_search`), 파지·이송 계획(`expert`, v1 원본이며 S0~S4가 사용) |
+| `pih/learning` | 데이터셋 상수, 증강, BC/ACT 정책, 탐색 정책(보류) |
+| `scripts/data` | 탐색 시연 수집, 보충 수집, 파지 오차(E0) 측정 |
+| `scripts/train`, `scripts/eval` | 탐색 정책 학습·평가(보류) |
+| `scripts/measure/v1`, `v2` | 검토 측정 A-1~A-3과 월드 v2 1~5단계 측정·그림 |
+| `tests` | 환경·로봇·작업·전문가 점검 |
+| `legacy` | Telepix 원본 중 현재 코드가 쓰지 않는 BC/ACT 학습·평가·복구·뷰어·데이터 확장 |
+
 [설치 및 실행](docs/run.md) · [MuJoCo Viewer](docs/viewer.md) · [기능별 문서](docs/README.md) · [성공 기준](docs/requirements.md#fr-02) · [변경 이력](docs/changelog.md)
