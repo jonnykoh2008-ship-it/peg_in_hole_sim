@@ -50,8 +50,9 @@ def touching_socket(model, data):
 
 
 def job(args):
-    seed, mode, ed, ep = args
-    cfg = es.Config(perception_mm=0.0, perception_deg=0.0, belief_err_mm=(ed, ep))
+    seed, mode, ed, ep = args[:4]
+    extra = args[4] if len(args) > 4 else {}
+    cfg = es.Config(perception_mm=0.0, perception_deg=0.0, belief_err_mm=(ed, ep), **extra)
     info = dict(seed=seed, pose=mode, e_d=ed, e_p=ep, cue="", L_r_start=np.nan,
                 L_depth_first_contact=np.nan, min_L_depth_s12=np.nan, s2_found=False,
                 s2_ticks=0, t_s1_start=np.nan, t_s3_start=np.nan)

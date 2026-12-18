@@ -224,3 +224,6 @@ __marimo__/
 
 # Agent
 AGENTS.md
+
+# MuJoCo runtime warnings
+MUJOCO_LOG.TXT

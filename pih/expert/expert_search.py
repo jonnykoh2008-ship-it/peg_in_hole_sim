@@ -76,6 +76,7 @@ class Config:
     contact_n: float = 2.5
     drop_mm: float = 1.2             # rim point below contact height => hole
     free_drop_mm: float = 3.0        # below the rim with no force => hole
+    s2_ref: str = "contact"          # S2 hole test reference: "contact" (S1 contact height) or "rim" (as S1)
     pitch_mm: float = 1.5
     spiral_speed: float = 0.010      # m/s along the path
     spiral_max_mm: float = 6.0
@@ -432,7 +433,8 @@ def run(model, seed, observe=None, *, mode, cfg=Config(), hook=None):
             res.spiral_ticks += 1
             if not command(dp, tilt_correction(axis_goal), phase="S2"):
                 return "S2:timeout"
-            if est_now()[2][2] < contact_z - cfg.drop_mm / 1000:
+            ref = contact_z if cfg.s2_ref == "contact" else HEIGHT
+            if est_now()[2][2] < ref - cfg.drop_mm / 1000:
                 arm.events[1] = 1
                 note("s2_found")
                 return "ok"
