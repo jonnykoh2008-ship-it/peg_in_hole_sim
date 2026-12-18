@@ -1,0 +1,82 @@
+[
+ {
+  "pad": "P0",
+  "solver": "C0",
+  "mode": "upright",
+  "residual_pad_contacts_0p5s": 0,
+  "xy_shift_0p5s_mm": 0.0074378495975850525,
+  "xy_shift_1s_mm": 0.007437855469580122,
+  "speed_1s_mm_s": 2.0572422110774454e-05,
+  "tilt_change_deg": 0.07952035577845738
+ },
+ {
+  "pad": "P0",
+  "solver": "C0",
+  "mode": "lying",
+  "residual_pad_contacts_0p5s": 0,
+  "xy_shift_0p5s_mm": 0.5436519778090172,
+  "xy_shift_1s_mm": 1.013365011592038,
+  "speed_1s_mm_s": 0.9398636482108252,
+  "tilt_change_deg": 0.14291713708761175
+ },
+ {
+  "pad": "P0",
+  "solver": "C3",
+  "mode": "upright",
+  "residual_pad_contacts_0p5s": 0,
+  "xy_shift_0p5s_mm": 0.00965277463441866,
+  "xy_shift_1s_mm": 0.00965277473149048,
+  "speed_1s_mm_s": 1.6578996861215618e-09,
+  "tilt_change_deg": 0.1821181523835953
+ },
+ {
+  "pad": "P0",
+  "solver": "C3",
+  "mode": "lying",
+  "residual_pad_contacts_0p5s": 0,
+  "xy_shift_0p5s_mm": 0.1256721981901932,
+  "xy_shift_1s_mm": 0.13696942295656148,
+  "speed_1s_mm_s": 0.024233627760855195,
+  "tilt_change_deg": 0.19917521105089311
+ },
+ {
+  "pad": "P2",
+  "solver": "C0",
+  "mode": "upright",
+  "residual_pad_contacts_0p5s": 0,
+  "xy_shift_0p5s_mm": 0.010284332610049863,
+  "xy_shift_1s_mm": 0.010284355007160552,
+  "speed_1s_mm_s": 7.98437805117415e-05,
+  "tilt_change_deg": 0.10324328117637363
+ },
+ {
+  "pad": "P2",
+  "solver": "C0",
+  "mode": "lying",
+  "residual_pad_contacts_0p5s": 0,
+  "xy_shift_0p5s_mm": 0.09326798033456211,
+  "xy_shift_1s_mm": 0.18334339162714416,
+  "speed_1s_mm_s": 0.1802131049164034,
+  "tilt_change_deg": 0.02342547569207354
+ },
+ {
+  "pad": "P2",
+  "solver": "C3",
+  "mode": "upright",
+  "residual_pad_contacts_0p5s": 0,
+  "xy_shift_0p5s_mm": 0.012930142722817768,
+  "xy_shift_1s_mm": 0.01293014454773768,
+  "speed_1s_mm_s": 0.0001061128133944749,
+  "tilt_change_deg": 0.18455078886699847
+ },
+ {
+  "pad": "P2",
+  "solver": "C3",
+  "mode": "lying",
+  "residual_pad_contacts_0p5s": 0,
+  "xy_shift_0p5s_mm": 0.2549474855919911,
+  "xy_shift_1s_mm": 0.5246080168594923,
+  "speed_1s_mm_s": 0.5418424188499354,
+  "tilt_change_deg": 0.07831636507934346
+ }
+]

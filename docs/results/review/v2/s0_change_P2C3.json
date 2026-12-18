@@ -1,0 +1,282 @@
+[
+ {
+  "seed": 10,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7082771265085371,
+  "axis_change_deg": 0.16626929548159736
+ },
+ {
+  "seed": 10,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.3154212987627198,
+  "axis_change_deg": 1.3683816264672646
+ },
+ {
+  "seed": 11,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7031037826209878,
+  "axis_change_deg": 0.16489570869185421
+ },
+ {
+  "seed": 11,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.462880356609467,
+  "axis_change_deg": 1.5767050751879326
+ },
+ {
+  "seed": 12,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7026178219779362,
+  "axis_change_deg": 0.16806761382036686
+ },
+ {
+  "seed": 12,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.4722986878607645,
+  "axis_change_deg": 1.5509258712043585
+ },
+ {
+  "seed": 13,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7093202838013467,
+  "axis_change_deg": 0.15496588652178145
+ },
+ {
+  "seed": 13,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.7214370871947673,
+  "axis_change_deg": 1.8296415472761907
+ },
+ {
+  "seed": 14,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7050718458249586,
+  "axis_change_deg": 0.16103308883408315
+ },
+ {
+  "seed": 14,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.534245674842781,
+  "axis_change_deg": 1.6312555282265708
+ },
+ {
+  "seed": 15,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7068581797169446,
+  "axis_change_deg": 0.1454082521737457
+ },
+ {
+  "seed": 15,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.2819187399776162,
+  "axis_change_deg": 1.4846498874929166
+ },
+ {
+  "seed": 16,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.6969546290372857,
+  "axis_change_deg": 0.1544762810536069
+ },
+ {
+  "seed": 16,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.3409618133987227,
+  "axis_change_deg": 1.4781258284176848
+ },
+ {
+  "seed": 17,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7043851390831042,
+  "axis_change_deg": 0.1642144044446718
+ },
+ {
+  "seed": 17,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 0.8781269571640827,
+  "axis_change_deg": 0.9027415199756278
+ },
+ {
+  "seed": 18,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7208036195450876,
+  "axis_change_deg": 0.13657438897630625
+ },
+ {
+  "seed": 18,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.2630710493772583,
+  "axis_change_deg": 1.3435718959985827
+ },
+ {
+  "seed": 19,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7101397239929055,
+  "axis_change_deg": 0.17406728402494184
+ },
+ {
+  "seed": 19,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.219073690627386,
+  "axis_change_deg": 1.3120592687426287
+ },
+ {
+  "seed": 20,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7013360127148,
+  "axis_change_deg": 0.16620083827241822
+ },
+ {
+  "seed": 20,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.098810405385006,
+  "axis_change_deg": 1.112301996793985
+ },
+ {
+  "seed": 21,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7166853173944425,
+  "axis_change_deg": 0.17000645375270537
+ },
+ {
+  "seed": 21,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.2138437057328006,
+  "axis_change_deg": 1.2289479627193727
+ },
+ {
+  "seed": 22,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7243376524501577,
+  "axis_change_deg": 0.15327686481900354
+ },
+ {
+  "seed": 22,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.220234639297115,
+  "axis_change_deg": 1.2391710177913389
+ },
+ {
+  "seed": 23,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7031030036782625,
+  "axis_change_deg": 0.15108121192839802
+ },
+ {
+  "seed": 23,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.2211865851990964,
+  "axis_change_deg": 1.2605390353356032
+ },
+ {
+  "seed": 24,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7180375748611291,
+  "axis_change_deg": 0.19059129722947427
+ },
+ {
+  "seed": 24,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 0.9457325756017995,
+  "axis_change_deg": 0.9455366729852556
+ },
+ {
+  "seed": 25,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7444381308201438,
+  "axis_change_deg": 0.1920573984862171
+ },
+ {
+  "seed": 25,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.182507907772526,
+  "axis_change_deg": 1.2558860340791909
+ },
+ {
+  "seed": 26,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7091123829625319,
+  "axis_change_deg": 0.16012888909667294
+ },
+ {
+  "seed": 26,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 0.9472772933481287,
+  "axis_change_deg": 0.9025179713260814
+ },
+ {
+  "seed": 27,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.696540246406713,
+  "axis_change_deg": 0.1542293706901137
+ },
+ {
+  "seed": 27,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.9663569006609685,
+  "axis_change_deg": 1.9743627321253647
+ },
+ {
+  "seed": 28,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7075559966029791,
+  "axis_change_deg": 0.15810185000746232
+ },
+ {
+  "seed": 28,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.1745982721093478,
+  "axis_change_deg": 1.246884857453429
+ },
+ {
+  "seed": 29,
+  "pose": "upright",
+  "ok": true,
+  "tip_shift_mm": 0.7116855287889864,
+  "axis_change_deg": 0.17411580503790475
+ },
+ {
+  "seed": 29,
+  "pose": "lying",
+  "ok": true,
+  "tip_shift_mm": 1.6594752564780801,
+  "axis_change_deg": 1.7671539869859374
+ }
+]

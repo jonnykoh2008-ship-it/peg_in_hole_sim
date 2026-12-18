@@ -1,0 +1,2408 @@
+{
+ "P0C0": [
+  {
+   "seed": 211,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.03889082196968039,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 211,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.18610412178803715,
+   "seconds": 10.839999999999431
+  },
+  {
+   "seed": 232,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.034647029447529065,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 232,
+   "pose": "lying",
+   "outcome": "timeout",
+   "failure": "",
+   "err": 0.5057703523459853,
+   "seconds": 11.999999999998789
+  },
+  {
+   "seed": 235,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.008180427277474173,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 235,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.34774895567295844,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 249,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.014092310200569676,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 249,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.35739516949999917,
+   "seconds": 10.399999999999675
+  },
+  {
+   "seed": 332,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.03135912093729525,
+   "seconds": 9.20000000000034
+  },
+  {
+   "seed": 332,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1793120192818365,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 346,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.020026042857033497,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 346,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1474661584620296,
+   "seconds": 10.359999999999697
+  },
+  {
+   "seed": 376,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.03573122863963288,
+   "seconds": 9.280000000000296
+  },
+  {
+   "seed": 376,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.274116752943137,
+   "seconds": 10.399999999999675
+  },
+  {
+   "seed": 393,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.016091649959294168,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 393,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4964504970630034,
+   "seconds": 11.279999999999188
+  },
+  {
+   "seed": 395,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.03830779330038013,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 395,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4729169510838208,
+   "seconds": 10.399999999999675
+  },
+  {
+   "seed": 406,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.0316216276452807,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 406,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.3595493473886842,
+   "seconds": 10.399999999999675
+  },
+  {
+   "seed": 445,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.021176464628460723,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 445,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2766462094352883,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 456,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.01816234344628563,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 456,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.28472239545043176,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 482,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.02072357674792754,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 482,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.13222633969442735,
+   "seconds": 10.359999999999697
+  },
+  {
+   "seed": 501,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.025512048814026727,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 501,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.17521032373123002,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 521,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.03675610386909786,
+   "seconds": 9.20000000000034
+  },
+  {
+   "seed": 521,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1648840032286813,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 554,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.03201840743126099,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 554,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.17504757369139223,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 560,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.02978704849162363,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 560,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.49641277874143114,
+   "seconds": 11.319999999999165
+  },
+  {
+   "seed": 573,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.04558445818159288,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 573,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.11642854483265241,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 582,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.06319569816721375,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 582,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.05981820352603159,
+   "seconds": 10.559999999999587
+  },
+  {
+   "seed": 588,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.022324561193354707,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 588,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.14758514189425623,
+   "seconds": 10.359999999999697
+  },
+  {
+   "seed": 643,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.0202974831465863,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 643,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.07152818581226186,
+   "seconds": 10.31999999999972
+  },
+  {
+   "seed": 651,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.033057145778204074,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 651,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.38255470097772415,
+   "seconds": 10.359999999999697
+  },
+  {
+   "seed": 710,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.07474052128120266,
+   "seconds": 9.600000000000119
+  },
+  {
+   "seed": 710,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.08651296750337098,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 829,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.47722993497081556,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 829,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1582523254830172,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 851,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.009157109100533682,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 851,
+   "pose": "lying",
+   "outcome": "timeout",
+   "failure": "retreat:timeout",
+   "err": 0.5083709449113358,
+   "seconds": 11.999999999998789
+  },
+  {
+   "seed": 10020,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.017994477135599936,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 10020,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4990693322135748,
+   "seconds": 11.319999999999165
+  },
+  {
+   "seed": 10029,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.011445206041932192,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10029,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.45164478382503986,
+   "seconds": 11.119999999999276
+  },
+  {
+   "seed": 10033,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4841409476831874,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10033,
+   "pose": "lying",
+   "outcome": "timeout",
+   "failure": "retreat:timeout",
+   "err": 0.5063831247568976,
+   "seconds": 11.999999999998789
+  },
+  {
+   "seed": 10097,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4870701494582971,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10097,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.39626001741191424,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 10270,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.02089919453172276,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 10270,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.09001893084078114,
+   "seconds": 10.559999999999587
+  },
+  {
+   "seed": 10330,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.046869936257504304,
+   "seconds": 9.20000000000034
+  },
+  {
+   "seed": 10330,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4958783379165857,
+   "seconds": 11.199999999999232
+  },
+  {
+   "seed": 10375,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.05646410595671645,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 10375,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4234526455864966,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 10382,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.034169874521451385,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 10382,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.35131024116390597,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 10385,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.012882645789207602,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10385,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.39863164897323594,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 10388,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.058189909343717976,
+   "seconds": 9.320000000000274
+  },
+  {
+   "seed": 10388,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2474887106034132,
+   "seconds": 10.359999999999697
+  },
+  {
+   "seed": 10438,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.018491385461247498,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10438,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.10856498746031144,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 10465,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.015564251542036507,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10465,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.11134399127105929,
+   "seconds": 10.31999999999972
+  },
+  {
+   "seed": 10569,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.026298638955313737,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 10569,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.08674865935709267,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 10596,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.00729876263357515,
+   "seconds": 9.440000000000207
+  },
+  {
+   "seed": 10596,
+   "pose": "lying",
+   "outcome": "timeout",
+   "failure": "retreat:timeout",
+   "err": 0.5020969210758339,
+   "seconds": 11.999999999998789
+  },
+  {
+   "seed": 10680,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.02989971306527135,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 10680,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.49810668910756606,
+   "seconds": 11.199999999999232
+  },
+  {
+   "seed": 10788,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.0190745938602929,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10788,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.21271965152577157,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 10909,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.019709337534251872,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 10909,
+   "pose": "lying",
+   "outcome": "timeout",
+   "failure": "",
+   "err": 0.5010495736728391,
+   "seconds": 11.999999999998789
+  },
+  {
+   "seed": 11460,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.02627984185106073,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 11460,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.13211399169355809,
+   "seconds": 10.399999999999675
+  },
+  {
+   "seed": 11731,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.020634440038935286,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 11731,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.15486159835470473,
+   "seconds": 10.31999999999972
+  },
+  {
+   "seed": 11983,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.0022759309972364356,
+   "seconds": 9.440000000000207
+  },
+  {
+   "seed": 11983,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2499704086831176,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 12002,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.07087185425170495,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 12002,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.3317768852643333,
+   "seconds": 10.359999999999697
+  },
+  {
+   "seed": 12045,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.03283459431669167,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 12045,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.11236569852726168,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 12075,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.022808512127791537,
+   "seconds": 9.20000000000034
+  },
+  {
+   "seed": 12075,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.15126206717722349,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 14555,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.014072354169350852,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 14555,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1486017609210301,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 15776,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.03078361905401891,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 15776,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1188750915864021,
+   "seconds": 10.31999999999972
+  }
+ ],
+ "P2C3": [
+  {
+   "seed": 211,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1442039225433204,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 211,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.462018301061696,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 232,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2088894076159422,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 232,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.344109489423088,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 235,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.19989886525569042,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 235,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.966873329009289,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 249,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1668480898665715,
+   "seconds": 9.20000000000034
+  },
+  {
+   "seed": 249,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.499565721469078,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 332,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.22809105571913976,
+   "seconds": 9.20000000000034
+  },
+  {
+   "seed": 332,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.637210906940767,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 346,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.18616512910347202,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 346,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.129146488297078,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 376,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2180474771037383,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 376,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.117123234301107,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 393,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.19508222927186844,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 393,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 3.819458891422407,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 395,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.277629127714366,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 395,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.785227095650377,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 406,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.18342195243254722,
+   "seconds": 9.440000000000207
+  },
+  {
+   "seed": 406,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.903266535011325,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 445,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.18539039697967294,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 445,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 5.046035068306092,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 456,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.23149243762931423,
+   "seconds": 9.000000000000451
+  },
+  {
+   "seed": 456,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.197264299237735,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 482,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1735709283916813,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 482,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.932324628244306,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 501,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.18977662858681507,
+   "seconds": 9.040000000000429
+  },
+  {
+   "seed": 501,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 5.197604737616794,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 521,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.15874054337498544,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 521,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.48084040343606,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 554,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20041962484580547,
+   "seconds": 9.040000000000429
+  },
+  {
+   "seed": 554,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.595209781485914,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 560,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.277763220168792,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 560,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 3.6941363420901094,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 573,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2203793592646502,
+   "seconds": 9.20000000000034
+  },
+  {
+   "seed": 573,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.875743529674353,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 582,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1356979288840194,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 582,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 3.920346712561264,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 588,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.23484327027356044,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 588,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 3.8086230659753317,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 643,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2643907980095253,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 643,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.43337753399918,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 651,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.27954008627524524,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 651,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.84527682931377,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 710,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.17853166391854172,
+   "seconds": 9.480000000000185
+  },
+  {
+   "seed": 710,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.055913512375559,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 829,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2301164391585149,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 829,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 5.033055122823778,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 851,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2606974240103536,
+   "seconds": 9.280000000000296
+  },
+  {
+   "seed": 851,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.605951414413771,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10020,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1795023315802169,
+   "seconds": 9.440000000000207
+  },
+  {
+   "seed": 10020,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.8408043467556485,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10029,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.19102267772015913,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 10029,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 5.253402299752314,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10033,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.17485685986339178,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 10033,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.454203122061988,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10097,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2006025947773904,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 10097,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 3.480639065374431,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10270,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2154951303937587,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 10270,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.08982437137676,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10330,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2206326886465348,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 10330,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 3.9594793667239716,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10375,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20124804583145342,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 10375,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.132225414651932,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10382,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2012048170516702,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 10382,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.744825923214042,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10385,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.18180127933047016,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10385,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.734059881074368,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10388,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.14444368330969568,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 10388,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.168149531470514,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10438,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2104869924222144,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 10438,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.050746545201593,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10465,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.16934989890635585,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10465,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.255682482840798,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10569,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.19243211970038074,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 10569,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 3.430345701559308,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10596,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2269187684279447,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 10596,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.7539491240806875,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10680,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.23041905914630767,
+   "seconds": 9.000000000000451
+  },
+  {
+   "seed": 10680,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 5.26699732105365,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10788,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2668803154284937,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 10788,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 3.6645335034349773,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10909,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2739791207337333,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10909,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.120200642549515,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 11460,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.21289259015210862,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 11460,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.31393910789644,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 11731,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.21306216630124283,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 11731,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.138897352856289,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 11983,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.16152412364478433,
+   "seconds": 9.56000000000014
+  },
+  {
+   "seed": 11983,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 3.4102199917853007,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 12002,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.14536949858142514,
+   "seconds": 9.440000000000207
+  },
+  {
+   "seed": 12002,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 3.8155230152803656,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 12045,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20479774398040088,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 12045,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.05617434999793,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 12075,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.25391102332429044,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 12075,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.165698775353055,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 14555,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.19772778040303524,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 14555,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.342657368391843,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 15776,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2266148596292504,
+   "seconds": 9.000000000000451
+  },
+  {
+   "seed": 15776,
+   "pose": "lying",
+   "outcome": "failed",
+   "failure": "S1:no_contact",
+   "err": 4.701901672568981,
+   "seconds": 9.240000000000318
+  }
+ ],
+ "P2C3_v2nominal": [
+  {
+   "seed": 211,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.23309710901003985,
+   "seconds": 9.20000000000034
+  },
+  {
+   "seed": 211,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.21111783537699322,
+   "seconds": 10.559999999999587
+  },
+  {
+   "seed": 232,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20763637424987189,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 232,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.22368183234818412,
+   "seconds": 10.559999999999587
+  },
+  {
+   "seed": 235,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20211623119067612,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 235,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.49430625459647,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 249,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.180845880349842,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 249,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.40280815987029156,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 332,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.22390015228020682,
+   "seconds": 9.20000000000034
+  },
+  {
+   "seed": 332,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.43997662646503927,
+   "seconds": 10.559999999999587
+  },
+  {
+   "seed": 346,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1814695987714302,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 346,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.37664997594807414,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 376,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.22319146468919604,
+   "seconds": 9.320000000000274
+  },
+  {
+   "seed": 376,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.27204123352628823,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 393,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.19677852001330146,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 393,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2150208985042515,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 395,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.26571287532008225,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 395,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4981194696578265,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 406,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1830393583354276,
+   "seconds": 9.440000000000207
+  },
+  {
+   "seed": 406,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.41799644294241706,
+   "seconds": 10.719999999999498
+  },
+  {
+   "seed": 445,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.18797094057689642,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 445,
+   "pose": "lying",
+   "outcome": "timeout",
+   "failure": "",
+   "err": 0.5141305274244835,
+   "seconds": 11.999999999998789
+  },
+  {
+   "seed": 456,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.24223664482891,
+   "seconds": 9.000000000000451
+  },
+  {
+   "seed": 456,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.12385332627523667,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 482,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1724968132042975,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 482,
+   "pose": "lying",
+   "outcome": "timeout",
+   "failure": "",
+   "err": 0.5383226565145688,
+   "seconds": 11.999999999998789
+  },
+  {
+   "seed": 501,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.190532935376496,
+   "seconds": 9.040000000000429
+  },
+  {
+   "seed": 501,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4322532787040722,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 521,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.18217485106007797,
+   "seconds": 9.280000000000296
+  },
+  {
+   "seed": 521,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.3644670330558671,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 554,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20453317402513949,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 554,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.06741925980670713,
+   "seconds": 10.639999999999542
+  },
+  {
+   "seed": 560,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.27092121066980746,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 560,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.31305948730611116,
+   "seconds": 10.559999999999587
+  },
+  {
+   "seed": 573,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2200634150351044,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 573,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.48887796383464804,
+   "seconds": 10.67999999999952
+  },
+  {
+   "seed": 582,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.13906142945232786,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 582,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.24373758687320665,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 588,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2279622501621271,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 588,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2844047921735346,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 643,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.24701959898977008,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 643,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.38493376250166433,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 651,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.28418795444867906,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 651,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.3881645557026907,
+   "seconds": 10.799999999999454
+  },
+  {
+   "seed": 710,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.18423629978405562,
+   "seconds": 9.480000000000185
+  },
+  {
+   "seed": 710,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.28129991550472394,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 829,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.24526266135932717,
+   "seconds": 9.040000000000429
+  },
+  {
+   "seed": 829,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.31596341118470456,
+   "seconds": 10.719999999999498
+  },
+  {
+   "seed": 851,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.26719631499621876,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 851,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.492318198348477,
+   "seconds": 10.639999999999542
+  },
+  {
+   "seed": 10020,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.13931610718217383,
+   "seconds": 9.56000000000014
+  },
+  {
+   "seed": 10020,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.26683899204299566,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 10029,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20460356027322815,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 10029,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.38898837461124397,
+   "seconds": 10.67999999999952
+  },
+  {
+   "seed": 10033,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.17486481597387726,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 10033,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.06683058713544003,
+   "seconds": 10.67999999999952
+  },
+  {
+   "seed": 10097,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20048060723988587,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 10097,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.3573343966059997,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 10270,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2145443148362849,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 10270,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2820051967095949,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 10330,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.22043411513997097,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 10330,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.36602371721392163,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 10375,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20285427486813884,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 10375,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2189841657624452,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 10382,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1960917079429116,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 10382,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1565668100002227,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 10385,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1687965294740843,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10385,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.04340042028433296,
+   "seconds": 10.67999999999952
+  },
+  {
+   "seed": 10388,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1324218179560862,
+   "seconds": 9.320000000000274
+  },
+  {
+   "seed": 10388,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4397140136156323,
+   "seconds": 10.559999999999587
+  },
+  {
+   "seed": 10438,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.21498406122609198,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 10438,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2883984564145773,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 10465,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.17025973560688595,
+   "seconds": 9.160000000000363
+  },
+  {
+   "seed": 10465,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.31380335108326646,
+   "seconds": 10.559999999999587
+  },
+  {
+   "seed": 10569,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.1883260661284158,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 10569,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.24610692422538746,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 10596,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.22439588613648884,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 10596,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.47720087511249126,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 10680,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.23203800417148832,
+   "seconds": 9.000000000000451
+  },
+  {
+   "seed": 10680,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4691940127192881,
+   "seconds": 10.639999999999542
+  },
+  {
+   "seed": 10788,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.25490333757744243,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 10788,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.36428531125680647,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 10909,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.26672794910526243,
+   "seconds": 9.240000000000318
+  },
+  {
+   "seed": 10909,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.38456942105108943,
+   "seconds": 10.519999999999609
+  },
+  {
+   "seed": 11460,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.211313829483185,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 11460,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.00618655053516839,
+   "seconds": 10.559999999999587
+  },
+  {
+   "seed": 11731,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20631060626340594,
+   "seconds": 9.080000000000407
+  },
+  {
+   "seed": 11731,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.21699420521739737,
+   "seconds": 10.439999999999653
+  },
+  {
+   "seed": 11983,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.16482695939182895,
+   "seconds": 9.600000000000119
+  },
+  {
+   "seed": 11983,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.37511656921896414,
+   "seconds": 10.599999999999564
+  },
+  {
+   "seed": 12002,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.14388162663880855,
+   "seconds": 9.440000000000207
+  },
+  {
+   "seed": 12002,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.29381790577113,
+   "seconds": 10.559999999999587
+  },
+  {
+   "seed": 12045,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.20524276106954753,
+   "seconds": 9.360000000000252
+  },
+  {
+   "seed": 12045,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.21226004471590773,
+   "seconds": 10.479999999999631
+  },
+  {
+   "seed": 12075,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.25782026108612316,
+   "seconds": 9.120000000000385
+  },
+  {
+   "seed": 12075,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.3892470651654044,
+   "seconds": 10.639999999999542
+  },
+  {
+   "seed": 14555,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.21210499239932726,
+   "seconds": 9.40000000000023
+  },
+  {
+   "seed": 14555,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.2296814286243282,
+   "seconds": 10.639999999999542
+  },
+  {
+   "seed": 15776,
+   "pose": "upright",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.22572613122038368,
+   "seconds": 9.000000000000451
+  },
+  {
+   "seed": 15776,
+   "pose": "lying",
+   "outcome": "success",
+   "failure": "",
+   "err": 0.4449027282875627,
+   "seconds": 10.67999999999952
+  }
+ ]
+}

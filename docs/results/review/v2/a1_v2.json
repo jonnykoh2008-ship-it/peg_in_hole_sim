@@ -1,0 +1,56 @@
+[
+ {
+  "params": "v1",
+  "seed": 50,
+  "outcome": "failed",
+  "failure": "S1:no_contact",
+  "err": 4.895080424574428,
+  "seconds": 9.240000000000318,
+  "backoffs": 0
+ },
+ {
+  "params": "v1",
+  "seed": 64,
+  "outcome": "failed",
+  "failure": "S1:no_contact",
+  "err": 3.9990047687046557,
+  "seconds": 9.240000000000318,
+  "backoffs": 0
+ },
+ {
+  "params": "v1",
+  "seed": 79,
+  "outcome": "failed",
+  "failure": "S1:no_contact",
+  "err": 3.7320378122201237,
+  "seconds": 9.240000000000318,
+  "backoffs": 0
+ },
+ {
+  "params": "v2nominal",
+  "seed": 50,
+  "outcome": "success",
+  "failure": "",
+  "err": 0.34941857327376263,
+  "seconds": 10.639999999999542,
+  "backoffs": 0
+ },
+ {
+  "params": "v2nominal",
+  "seed": 64,
+  "outcome": "success",
+  "failure": "",
+  "err": 0.3784253163370846,
+  "seconds": 10.599999999999564,
+  "backoffs": 0
+ },
+ {
+  "params": "v2nominal",
+  "seed": 79,
+  "outcome": "success",
+  "failure": "",
+  "err": 0.2664792926723654,
+  "seconds": 10.439999999999653,
+  "backoffs": 0
+ }
+]
